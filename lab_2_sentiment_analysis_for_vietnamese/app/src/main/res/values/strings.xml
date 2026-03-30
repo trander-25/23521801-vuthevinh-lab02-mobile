@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Lab-01-Ex2</string>
+    <string name="screen_title">Groq Sentiment</string>
+    <string name="screen_subtitle">Nhap doan van ban de phan tich cam xuc</string>
+    <string name="input_hint">Enter text to analyze sentiment</string>
+    <string name="analyze_button">Analyze Sentiment</string>
+    <string name="analyzing_button">Analyzing...</string>
+    <string name="sentiment_icon_content_description">Sentiment icon</string>
+    <string name="default_result">Sentiment: neutral (score: 0.00)</string>
+    <string name="empty_input_error">Please enter text first.</string>
+    <string name="api_key_missing">Missing Groq API key. Add API_GROQ or GROQ_API_KEY in local.properties, .env, or environment variables.</string>
+    <string name="analysis_in_progress">Analyzing...</string>
+    <string name="analysis_failed">Could not analyze sentiment.</string>
+    <string name="analysis_failed_with_reason">Could not analyze sentiment: %1$s</string>
+    <string name="analysis_failed_unknown_reason">Unknown error. Check internet, API key, or Groq quota.</string>
+    <string name="result_format">Sentiment: %1$s (score: %2$.2f)</string>
+    <string name="sentiment_happy">happy</string>
+    <string name="sentiment_sad">sad</string>
+    <string name="sentiment_neutral">neutral</string>
+</resources>

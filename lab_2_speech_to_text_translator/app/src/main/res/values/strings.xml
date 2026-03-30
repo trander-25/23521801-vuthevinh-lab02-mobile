@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Speech Translator Demo</string>
+
+    <string name="title_demo">Speech to Text + Translation (Free API)</string>
+    <string name="label_source_language">Source language</string>
+    <string name="label_target_language">Target language</string>
+    <string name="label_original_text">Original text</string>
+    <string name="label_translated_text">Translated text</string>
+
+    <string name="language_auto_detect">Auto detect</string>
+    <string name="language_english">English</string>
+    <string name="language_vietnamese">Vietnamese</string>
+    <string name="language_korean">Korean</string>
+    <string name="language_japanese">Japanese</string>
+
+    <string name="action_start_listening">Start recording</string>
+    <string name="action_stop_listening">Stop recording</string>
+
+    <string name="status_idle">Idle</string>
+    <string name="status_starting">Starting...</string>
+    <string name="status_listening">Listening...</string>
+    <string name="status_voice_detected">Voice detected</string>
+    <string name="status_processing">Processing speech...</string>
+    <string name="status_translating">Translating...</string>
+    <string name="status_done">Done</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_translation_failed">Translation failed</string>
+    <string name="status_not_available">Speech recognition service is not available on this device.</string>
+    <string name="status_permission_denied">Microphone permission denied.</string>
+
+    <string name="text_original_placeholder">Original speech will appear here...</string>
+    <string name="text_translation_placeholder">Translation will appear here...</string>
+    <string name="text_translating">Translating text...</string>
+    <string name="text_empty">No speech recognized.</string>
+
+    <string name="error_audio">Audio recording error.</string>
+    <string name="error_client">Client side error.</string>
+    <string name="error_permission">Microphone permission missing.</string>
+    <string name="error_network">Network error while recognizing speech.</string>
+    <string name="error_network_timeout">Network timeout.</string>
+    <string name="error_no_match">No match, please try again.</string>
+    <string name="error_busy">Recognizer is busy, try again.</string>
+    <string name="error_server">Speech server error.</string>
+    <string name="error_speech_timeout">No speech input detected.</string>
+    <string name="error_translation_failed">Could not translate right now. Please try again.</string>
+    <string name="error_translation_failed_with_reason">Could not translate: %1$s</string>
+    <string name="error_unknown">Unknown error (%1$d).</string>
+</resources>
